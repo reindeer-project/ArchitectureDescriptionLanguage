@@ -148,9 +148,9 @@
           },
           "description": {
             "title": "Description of the service",
-            "description": "REQUIRED. The key MUST be 2 letter language code of ISO 639-1. And the value MUST be within 500 letters string of UTF-8. The description of the service, adopting this cloud design. It SHOULD be the concise memo including every keyword of the purpose and functions of the system. This text MAY be used as the search index by external tools. https://docs.reindeer.tech/index.html#s-info",
+            "description": "REQUIRED. The key MUST be 2 letter language code of ISO 639-1. And the value MUST be within 2000 letters string of UTF-8. The description of the service, adopting this cloud design. It SHOULD be the concise memo including every keyword of the purpose and functions of the system. This text MAY be used as the search index by external tools. https://docs.reindeer.tech/index.html#s-info",
             "type": "object",
-            "$ref": "https://reindeer.tech/adl-schema/v3/description.json"
+            "$ref": "https://reindeer.tech/adl-schema/v3/longDescription.json"
           },
           "status": {
             "title": "The status of the ADL",
@@ -790,6 +790,19 @@
           "^[a-z]{2}$": {
             "type": "string",
             "maxLength": 500
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "uri": "https://reindeer.tech/adl-schema/v3/longDescription.json",
+      "schema": {
+        "type": "object",
+        "patternProperties": {
+          "^[a-z]{2}$": {
+            "type": "string",
+            "maxLength": 2000
           }
         },
         "additionalProperties": false
@@ -1803,7 +1816,7 @@
           },
           "condition": {
             "title": "Condition",
-            "description": "REQUIRED. A description of the state condition that starts the processing, e.g. when errors exceed 10 in 5 minutes. Keys MUST be ISO 639-1 two-letter language codes.",
+            "description": "REQUIRED. A description of the state condition that starts the processing, e.g. when errors exceed 10 in 5 minutes. Keys MUST be ISO 639-1 two-letter language codes. And the value MUST be within 500 letters string of UTF-8.",
             "type": "object",
             "$ref": "https://reindeer.tech/adl-schema/v3/description.json"
           },
