@@ -148,9 +148,9 @@
           },
           "description": {
             "title": "サービスの説明",
-            "description": "必須. このクラウドデザインを適用するサービスの説明です。 それはシステムの目的と機能のすべてのキーワードを含む簡潔なメモであるべきです。 このテキストは外部ツールによる検索インデックスとして使われる可能性があります。 キーはISO 639-1の2文字の言語コードでなければなりません。 そして値はUTF-8の70文字以内の文字列でなければなりません。 https://docs.reindeer.tech/index_ja.html#s-info",
+            "description": "必須. このクラウドデザインを適用するサービスの説明です。 それはシステムの目的と機能のすべてのキーワードを含む簡潔なメモであるべきです。 このテキストは外部ツールによる検索インデックスとして使われる可能性があります。 キーはISO 639-1の2文字の言語コードでなければなりません。 そして値はUTF-8の2000文字以内の文字列でなければなりません。 https://docs.reindeer.tech/index_ja.html#s-info",
             "type": "object",
-            "$ref": "https://reindeer.tech/adl-schema/v3/description.json"
+            "$ref": "https://reindeer.tech/adl-schema/v3/longDescription.json"
           },
           "status": {
             "title": "ADLの状態",
@@ -790,6 +790,19 @@
           "^[a-z]{2}$": {
             "type": "string",
             "maxLength": 500
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "uri": "https://reindeer.tech/adl-schema/v3/longDescription.json",
+      "schema": {
+        "type": "object",
+        "patternProperties": {
+          "^[a-z]{2}$": {
+            "type": "string",
+            "maxLength": 2000
           }
         },
         "additionalProperties": false
@@ -1803,7 +1816,7 @@
           },
           "condition": {
             "title": "状態の条件",
-            "description": "必須. 処理が始まる状態の条件の説明です。例: エラーが5分間に10件を超えたとき。キーはISO 639-1の2文字の言語コードでなければなりません。",
+            "description": "必須. 処理が始まる状態の条件の説明です。例: エラーが5分間に10件を超えたとき。キーはISO 639-1の2文字の言語コードでなければなりません。 そして値はUTF-8の500文字以内の文字列でなければなりません。",
             "type": "object",
             "$ref": "https://reindeer.tech/adl-schema/v3/description.json"
           },
