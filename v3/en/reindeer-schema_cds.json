@@ -480,9 +480,9 @@
           },
           "description": {
             "title": "The description of the use case",
-            "description": "REQUIRED. The key MUST be 2 letter language code of ISO 639-1. And the value MUST be within 500 letters string of UTF-8. The description of the use case. https://docs.reindeer.tech/index.html#s-usecase",
+            "description": "REQUIRED. The key MUST be 2 letter language code of ISO 639-1. And the value MUST be within 1000 letters string of UTF-8. The description of the use case. https://docs.reindeer.tech/index.html#s-usecase",
             "type": "object",
-            "$ref": "https://reindeer.tech/adl-schema/v3/description.json"
+            "$ref": "https://reindeer.tech/adl-schema/v3/useCaseDescription.json"
           },
           "trigger": {
             "title": "Trigger of the use case",
@@ -803,6 +803,19 @@
           "^[a-z]{2}$": {
             "type": "string",
             "maxLength": 2000
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "uri": "https://reindeer.tech/adl-schema/v3/useCaseDescription.json",
+      "schema": {
+        "type": "object",
+        "patternProperties": {
+          "^[a-z]{2}$": {
+            "type": "string",
+            "maxLength": 1000
           }
         },
         "additionalProperties": false

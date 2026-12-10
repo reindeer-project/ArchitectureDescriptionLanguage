@@ -473,9 +473,9 @@
           },
           "description": {
             "title": "ユースケースの説明",
-            "description": "必須. ユースケースの説明です。 このテキストは外部ツールによる検索インデックスとして使われる可能性があります。 キーはISO 639-1の2文字の言語コードでなければなりません。 そして値はUTF-8の500文字以内の文字列でなければなりません。 https://docs.reindeer.tech/index_ja.html#s-usecase",
+            "description": "必須. ユースケースの説明です。 このテキストは外部ツールによる検索インデックスとして使われる可能性があります。 キーはISO 639-1の2文字の言語コードでなければなりません。 そして値はUTF-8の1000文字以内の文字列でなければなりません。 https://docs.reindeer.tech/index_ja.html#s-usecase",
             "type": "object",
-            "$ref": "https://reindeer.tech/adl-schema/v1/description.json"
+            "$ref": "https://reindeer.tech/adl-schema/v1/useCaseDescription.json"
           },
           "trigger": {
             "title": "ユースケースの開始点",
@@ -784,6 +784,19 @@
           "^[a-z]{2}$": {
             "type": "string",
             "maxLength": 2000
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "uri": "https://reindeer.tech/adl-schema/v1/useCaseDescription.json",
+      "schema": {
+        "type": "object",
+        "patternProperties": {
+          "^[a-z]{2}$": {
+            "type": "string",
+            "maxLength": 1000
           }
         },
         "additionalProperties": false
