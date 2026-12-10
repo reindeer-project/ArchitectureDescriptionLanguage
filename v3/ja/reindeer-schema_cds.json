@@ -973,6 +973,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-trigger-timedAction",
+            "type": "boolean"
+          },
           "internet": {
             "title": "インターネット通信",
             "description": "必須. この接続がインターネット経由か否かを示します。 https://docs.reindeer.tech/index_ja.html#s-trigger-timedAction",
@@ -1115,6 +1120,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-traffic-passThroughRatio",
+            "type": "boolean"
           },
           "internet": {
             "title": "インターネット利用",
@@ -1309,6 +1319,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-trigger-sessionaccess",
+            "type": "boolean"
+          },
           "internet": {
             "title": "インターネット通信",
             "description": "必須. この接続がインターネット経由か否かを示します。 https://docs.reindeer.tech/index_ja.html#s-trigger-sessionaccess",
@@ -1462,6 +1477,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-trigger-messageaccess",
+            "type": "boolean"
+          },
           "internet": {
             "title": "インターネット通信",
             "description": "必須. この接続がインターネット経由か否かを示します。 https://docs.reindeer.tech/index_ja.html#s-trigger-messageaccess",
@@ -1599,6 +1619,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-trigger-streamaccess",
+            "type": "boolean"
           },
           "internet": {
             "title": "インターネット通信",
@@ -1741,6 +1766,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "設定で決まるポート",
+            "description": "任意（既定は false）. true のとき、ports はよく使われる値で、実際のポートは利用者が設定する接続先（URLなど）で決まります。true でも ports は空にしません。 https://docs.reindeer.tech/index_ja.html#s-trigger-stateaction",
+            "type": "boolean"
           },
           "internet": {
             "title": "インターネット通信",
