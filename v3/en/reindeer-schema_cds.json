@@ -973,6 +973,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-trigger-timedAction",
+            "type": "boolean"
+          },
           "internet": {
             "title": "Internet usage",
             "description": "REQUIRED. Whether use internet use or not for this connection. https://docs.reindeer.tech/index.html#s-trigger-timedAction",
@@ -1115,6 +1120,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-traffic-passThroughRatio",
+            "type": "boolean"
           },
           "internet": {
             "title": "Internet usage",
@@ -1309,6 +1319,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-trigger-sessionaccess",
+            "type": "boolean"
+          },
           "internet": {
             "title": "Internet usage",
             "description": "REQUIRED. Use internet or not for this trigger. https://docs.reindeer.tech/index.html#s-trigger-sessionaccess",
@@ -1462,6 +1477,11 @@
               "type": "integer"
             }
           },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-trigger-messageaccess",
+            "type": "boolean"
+          },
           "internet": {
             "title": "Internet usage",
             "description": "REQUIRED. Whether use internet use or not for this connection. https://docs.reindeer.tech/index.html#s-trigger-messageaccess",
@@ -1599,6 +1619,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-trigger-streamaccess",
+            "type": "boolean"
           },
           "internet": {
             "title": "Internet usage",
@@ -1741,6 +1766,11 @@
             "items": {
               "type": "integer"
             }
+          },
+          "portsConfigurable": {
+            "title": "Ports set by configuration",
+            "description": "OPTIONAL (default false). When true, ports holds the usual value, and the actual port is set by the endpoint the user configures (such as a URL). Keep ports non-empty even when true. https://docs.reindeer.tech/index.html#s-trigger-stateaction",
+            "type": "boolean"
           },
           "internet": {
             "title": "Internet usage",
